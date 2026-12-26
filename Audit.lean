@@ -20,3 +20,20 @@ import LeanRadiationPressureDerivation.Carrier
 #print axioms RadiationPressure.central_charge_retained
 #print axioms RadiationPressure.regulator_responds
 #print axioms RadiationPressure.recoil_experiment
+
+
+#print axioms RadiationPressure.first_wake_and_front
+#print axioms RadiationPressure.Wide.lift_step
+#print axioms RadiationPressure.Wide.launch_no_wrap
+#print axioms RadiationPressure.Wide.moment_window
+#print axioms RadiationPressure.Wide.rescaled_charge_conserved
+#print axioms RadiationPressure.Wide.native_optical_balance
+#print axioms RadiationPressure.Wide.incoming_envelope
+#print axioms RadiationPressure.Wide.late_drift_of_margin
+#print axioms RadiationPressure.Wide.window_controls
+#print axioms RadiationPressure.Wide.wide_first_wake
+#print axioms RadiationPressure.Wide.moment_on_unwrapped_support
+#print axioms RadiationPressure.Wide.window_is_unwrapped
+#print axioms RadiationPressure.Wide.next_interval_controls
+#print axioms RadiationPressure.Wide.first_interval_on_nine
+#print axioms RadiationPressure.Wide.followup_not_cleared_at_one_percent

@@ -1,3 +1,3 @@
 module
 
-public import LeanRadiationPressureDerivation.Recoil
+public import LeanRadiationPressureDerivation.ClearanceCheck

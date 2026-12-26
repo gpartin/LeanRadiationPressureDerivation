@@ -47,5 +47,11 @@ native lattice-coordinate observations of a transversely uniform slab on a
 finite interval. A momentum budget, persistent recoil after the pulse, a
 physical ruler/clock calibration, and the continuum pressure law remain open.
 
+The [post-pulse research](POST_PULSE.md) proves another forward displacement
+on a wider grid, with the exact reverse and no-pulse controls. It also gives
+the native optical-flow balance and a quantitative clearance test. At the original slab plane, incoming activity during the extra forward
+interval still exceeds the one-percent clearance threshold. A later cleared
+window remains open.
+
 G. D. Partin directed the research. AI assistance was used for formalization
 and verification. Source is released under the MIT license.
