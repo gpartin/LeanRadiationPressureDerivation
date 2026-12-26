@@ -1,0 +1,15 @@
+name = "LeanRadiationPressureDerivation"
+defaultTargets = ["LeanRadiationPressureDerivation"]
+
+[[lean_lib]]
+name = "LeanRadiationPressureDerivation"
+
+[[require]]
+name = "C19Core"
+git = "https://github.com/gpartin/C19Core.git"
+rev = "57b1b5123c87c1682579c48e507bd1827476f6d5"
+
+[[require]]
+name = "LeanMaxwellDerivation"
+git = "https://github.com/gpartin/LeanMaxwellDerivation.git"
+rev = "09666f7158464a48744995223f975a528ea52dc8"
