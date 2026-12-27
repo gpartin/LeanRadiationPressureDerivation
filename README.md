@@ -48,8 +48,11 @@ transverse component at the target.
 
 See the [proof plan](PROOF_PLAN.md) and [red-team review](RED_TEAM.md). These are
 native lattice-coordinate observations of a transversely uniform slab on a
-finite interval. A momentum budget, persistent recoil after the pulse, a
-physical ruler/clock calibration, and the continuum pressure law remain open.
+finite interval. The earlier default-branch proof leaves the momentum budget
+open; the [archived preprint source](paper/README.md) and its Stage 7 dependency
+provide the native first-two-update, five-plane momentum comparison and exact
+axial balance, while whole-pulse clearance, persistent recoil, physical
+ruler/clock calibration, and the continuum pressure coefficient remain open.
 
 G. D. Partin directed the research. AI assistance was used for formalization
 and verification. Source is released under the MIT license.
