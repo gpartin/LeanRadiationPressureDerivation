@@ -27,6 +27,18 @@
       "configFile": "lakefile.toml"
     },
     {
+      "type": "git",
+      "url": "https://github.com/gpartin/LeanStressEnergyDerivation.git",
+      "rev": "97eb41e3e0cede18c60cba534fc64af2dd7b0d11",
+      "inputRev": "97eb41e3e0cede18c60cba534fc64af2dd7b0d11",
+      "subDir": null,
+      "scope": "",
+      "inherited": false,
+      "name": "LeanStressEnergyDerivation",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml"
+    },
+    {
       "url": "https://github.com/leanprover-community/mathlib4",
       "type": "git",
       "subDir": null,

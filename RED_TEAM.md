@@ -25,3 +25,20 @@ full coupled action. The two launch directions are controls of the carrier,
 and the optical field after interaction is a live field. A late-time velocity,
 a photon-to-target momentum budget, a pressure coefficient in operational
 units, and localized three-dimensional targets remain open.
+## Axial momentum and the early comparison
+
+The phase-charge center and the staggered axial momentum are two different
+observables. The momentum proof reads each committed pair of layers with the
+same kinetic pairing. The material reading uses Ψ. The two χ readings use
+complementary projections after the exact evolution. Their sum recovers the
+unprojected finite-lattice momentum. The dark slab isolates what the slab does
+without the pulse. The optical-only control isolates what the same pulse does
+without the slab. Both use the same live V3.7 update.
+
+The test compares the two changes from the initial link on five consecutive
+planes. The lower and upper rational bounds are conclusions of the proof. The
+evaluator is related to the exact complex-valued site update for every
+rational input, and the initial rational samples are checked against the
+existing launch. A negative match in this window leaves whole-pulse
+pressure and continuum calibration open. Stage 7 explicitly includes
+boundary stress and the two computed translation remainders.

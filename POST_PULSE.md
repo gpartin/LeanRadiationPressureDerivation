@@ -72,8 +72,30 @@ history, with positive retained charge and a current margin. Neither the
 earliest-front cone nor the continuous-band tail of a free optical model
 supplies those hypotheses for the live matter-loaded mask. The exact
 second forward displacement therefore broadens the first-contact result
-and leaves post-clearance drift open. Whole-pulse mechanical momentum and
-a continuum pressure coefficient also remain open.
+and leaves post-clearance drift open.
+
+## Axial momentum on the same launch
+
+`SlabImpulse.lean` applies the StressEnergy Stage 7 theorem to the original
+live slab, a dark slab, and the freely evolved optical launch with matter
+removed. The reciprocal V3.7 update advances both fields in every history.
+The reading partitions into Ψ matter, transverse χ light, and longitudinal
+χ wake. All three use the same staggered kinetic pairing. The difference
+of the three histories obeys a single exact ring momentum budget, including
+the native onsite and exterior-area translation remainders.
+
+`ImpulseFront.lean` uses the first two updates and five observation planes
+centered on the slab. It compares momentum changes relative to the
+initial link and subtracts both controls. It bounds the material gain
+between 0.004 and 0.005, the transverse loss between 0.010 and 0.011, and
+the longitudinal wake gain between 0.070 and 0.072 in the same raw units.
+The early transverse loss therefore exceeds the Ψ gain. The independent
+χ wake, nonlinear translation remainders, and regional boundary stresses
+matter to this comparison.
+
+This window resolves the initial transfer within the original launch.
+Whole-pulse momentum after clearance, its physical calibration, and a
+continuum pressure coefficient remain open.
 
 ## LeanPool disposition
 

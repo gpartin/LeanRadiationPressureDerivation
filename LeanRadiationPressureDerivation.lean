@@ -1,3 +1,3 @@
 module
 
-public import LeanRadiationPressureDerivation.ClearanceCheck
+public import LeanRadiationPressureDerivation.ImpulseFront

@@ -37,3 +37,16 @@ import LeanRadiationPressureDerivation.Carrier
 #print axioms RadiationPressure.Wide.next_interval_controls
 #print axioms RadiationPressure.Wide.first_interval_on_nine
 #print axioms RadiationPressure.Wide.followup_not_cleared_at_one_percent
+
+#check StressEnergy.Momentum.native_ring_momentum_balance
+#check RadiationPressure.Impulse.matched_impulse_budget
+#check RadiationPressure.Impulse.matched_impulse_over_window
+#check RadiationPressure.Impulse.front_impulse_mismatch
+#print axioms RadiationPressure.Impulse.reading_partition
+#print axioms RadiationPressure.Impulse.live_slab_balance
+#print axioms RadiationPressure.Impulse.optical_history_no_wrap
+#print axioms RadiationPressure.Impulse.matched_impulse_budget
+#print axioms RadiationPressure.Impulse.matched_impulse_over_window
+#print axioms RadiationPressure.Impulse.transverse_loss_matches_matter_iff
+#print axioms RadiationPressure.Impulse.front_wake_bounds
+#print axioms RadiationPressure.Impulse.front_impulse_mismatch
