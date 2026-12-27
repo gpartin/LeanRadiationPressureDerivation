@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\title{Live-Slab Recoil and Axial Momentum Balance from a Two-Field C19 Lattice Action}
+\author{Greg D. Partin\\Emergent Physics Lab\\\href{https://orcid.org/0009-0004-0327-6528}{ORCID: 0009-0004-0327-6528}}
+\date{December 26, 2026 \quad Version 1.0}
+\begin{document}
+\sloppy
+\maketitle
+\begin{abstract}
+A prepared transverse regulator pulse incident on a material slab in the reciprocal two-field C19 lattice produces a positive first displacement of the conserved material phase-charge center. An exact mirror control reverses the motion, removing the pulse gives zero displacement, and changing only the incident phase advance reverses the first displacement. A wider periodic preparation exhibits a second forward displacement but still has incoming optical spring flow above a specified one-percent clearance threshold. We derive an exact centered axial momentum balance from the unchanged action, retaining onsite and nonlinear area-channel translation residuals. Matched illuminated, dark-slab and material-free optical histories partition a common momentum readout into material, transverse regulator and longitudinal regulator channels. Kernel-checked rational inequalities establish that, in the original five-plane observation window over the first two updates, the transverse loss exceeds the positive material gain; the longitudinal regulator gain is also positive. These are native lattice results for prepared histories, not a calibrated continuum radiation-pressure law or a proof of sustained recoil after optical clearance. The formalization is submitted to LeanPool for review.
+\end{abstract}
+\section{Question and native action}
+Electromagnetic radiation and momentum transfer are standard subjects of classical electrodynamics \cite{maxwell}. In the C19 framework the more limited question is whether a prepared optical waveform can displace initially stationary material under the same coupled action, without adding a phenomenological force, and whether the displacement admits an independently measured momentum budget. The free optical carrier is connected to the C19 Maxwell sector \cite{optics}; the present calculation does not substitute Maxwell stress or a radiation-pressure coefficient into the update.
+
+Let $\Psi_x,\chi_x\in\C^3$ at each site $x$. Set $\rho_\Psi=\norm{\Psi_x}^2$, $\rho_\chi=\norm{\chi_x}^2$, $W_x=\chi_x\times\Psi_x$. The six signed axis offsets have weight two and the twelve signed edge offsets have weight one. The center is not a bond. For the pinned C19Core action, $\chi_0=\kappa=19$ and the two kinetic weights are one \cite{core}. The kinetic term is $\frac12\sum_x(\norm{\dot\Psi_x}^2+\norm{\dot\chi_x}^2)$ and
+\begin{align}
+U={}&\sum_x\left[\frac{(\rho_\chi-361)^6}{4\,19^8}
++\frac{\rho_\Psi\rho_\chi}{2}+\frac{\rho_\Psi^2}{4}\right]\\
+&+\sum_{x,d}w_d\left[\frac{\norm{W_x-W_{x+d}}^2}{2\cdot361}
++\frac{\norm{\chi_x-\chi_{x+d}}^2}{2}\right].\nonumber
+\end{align}
+The sum includes both orientations. Define $G_x=\sum_d w_d(W_x-W_{x+d})$, $H_x=\sum_d w_d(\chi_x-\chi_{x+d})$. The native equations are
+\begin{align}
+\ddot\Psi_x&=-(\rho_\Psi+\rho_\chi)\Psi_x-\frac{2}{361}G_x\times\overline{\chi_x},\\
+\ddot\chi_x&=-\left[\rho_\Psi+\frac{3(\rho_\chi-361)^5}{19^8}\right]\chi_x
+-\frac{2}{361}\overline{\Psi_x}\times G_x-2H_x .
+\end{align}
+The synchronous step is $q^{n+1}=2q^n-q^{n-1}+h^2F(q^n)$, where $q=(\Psi,\chi)$ and $F$ is the paired native force. Both fields evolve; the only externally chosen quantities are the initial adjacent layers. On the integer covering line we use local force expressions, not a finite total energy for the nonzero background.
+\section{Prepared histories and material displacement}
+Restrict to transverse-uniform states on the periodic three-dimensional lattice, retaining the coordinate $i$ along the propagation axis modulo $N$. The C19 vector stencil is exactly
+\[
+12\{q_{i+1}-q_i+q_{i-1}-q_i\}.
+\]
+The planar reduction is verified by lifting its step to the full periodic cubic geometry. On the integer covering line, the same force depends on one neighboring plane on each side; the cone and no-wrap lemmas give finite-interval agreement when the starting copies agree on the required larger interval.
+
+The original launch has $h^2=1/390$. The slab is initially at $i=0$, with $\Psi^0_0=(1,0,0)$ and $\Psi^{-1}_0=(1-\mathrm i,0,0)$, and zero material elsewhere. The axial regulator is $b=57/5$, and the transverse carrier amplitude $a=76/5$ satisfies $a^2+b^2=361$. Put $u=5a/13$, $v=-12a/13$. The current-layer optical samples at planes $-1,-2$ are $(u,v)$ and $(v,-u)$; elsewhere they vanish. The older transverse sample $(s,t)$ is rotated to
+\[
+(s c-\eta t s_0,\ t c+\eta s s_0),\qquad
+c=63/65,\quad s_0=16/65,\quad \eta=\pm1.
+\]
+Thus the direction control changes only the older optical layer. A dark history removes the transverse samples, not the shared axial background or material. The mirror history reflects the entire launch. The slab-free control used below instead sets material to zero in both initial layers and retains the same optical seed. All are unrestricted native histories after their preparation \cite{recoil}.
+
+For adjacent layers $p,q$ define the rescaled material phase-link charge
+\[
+Q_i(p,q)=\operatorname{Im}\sum_{j=0}^2\overline{\Psi_{p,i,j}}\Psi_{q,i,j}.
+\]
+This is the native conserved phase charge multiplied by $h$, not the intensity of one layer. Its sum is one on the original launch and stays one. Exact phase continuity gives $Q_i(q,r)-Q_i(p,q)=-h^2 J_i(q)$ for the directed action-bond outward pairing $J_i$. Pairing the two reverse orientations cancels the global outward sum. Coordinate weighting converts continuity into a signed transport identity (\texttt{moment\_step}, \texttt{moment\_window}). On the early support $[-1,1]$, the normalized unwrapped charge moment is $Q_1-Q_{-1}$. Initially this is zero; it remains zero on the first unrestricted layer pair.
+
+\texttt{RadiationPressure.recoil\_experiment} proves that the next moment is positive in the incoming preparation, its exact negative in the mirrored history, zero in the dark control, and negative for $\eta=-1$. More than $99/100$ of total phase charge is then at plane zero. The same first recoil is recovered on the nine-plane ring by \texttt{first\_interval\_on\_nine}; \texttt{next\_interval\_controls} gives another strictly positive displacement, the negative of it in the mirrored history, and zero without the pulse. The optical-flow reading $I_n$ sums the inward transverse spring-flow contributions at the original plane; it is not the signed momentum defined below. The theorem \texttt{followup\_not\_cleared\_at\_one\_percent} gives
+\[
+I_2>(I_0+I_1)/100 .
+\]
+Thus the second forward interval fails this clearance criterion. Neither the charge-center displacement nor that criterion establishes free motion after the entire pulse leaves.
+\section{Axial momentum and the exact translation balance}
+Use the real symmetric bilinear pairing $B(q,v)=\operatorname{Re}(\langle\Psi_q,\Psi_v\rangle+\langle\chi_q,\chi_v\rangle)$, where $\langle u,v\rangle=\sum_j\bar u_j v_j$. For a layer $q$ write $S_i(q)=q_{i+1}-q_{i-1}$. The centered native momentum reading is
+\[
+P_i(p,q)=-\tfrac14 B(q_i-p_i,S_i(p)+S_i(q)).
+\]
+It retains the time step and lattice spacing factors (the reading is in common raw lattice units). For arbitrary adjacent pairs $p,q,r$, bilinearity and symmetry give the exact product identity
+\begin{align}
+ P_i(q,r)-P_i(p,q)+K_{i,i+1}-K_{i-1,i}
+=-\tfrac12 B(r_i-2q_i+p_i,S_i(q)),\\
+ K_{ij}=\tfrac14[B(r_i-q_i,r_j-q_j)+B(q_i-p_i,q_j-p_j)] .
+\end{align}
+Here $K$ is the kinetic interface term. This identity uses no force model; insert the actual C19 force next.
+
+Define the channel map $A(q)=(\chi_q\times\Psi_q,\chi_q)$, its derivative $DA(q)v=(\chi_q\times v_\Psi+v_\chi\times\Psi_q,v_\chi)$, and the channel pairing $C$ with weights $(1/361,1)$. Write $V(q)$ for the onsite potential in (1), $f(q)$ for its negative gradient, and
+\[
+D_i=12(A(q_{i+1})-2A(q_i)+A(q_{i-1})).
+\]
+The exact derivative of the bond channel gives $B(F_i-f(q_i),v)=C(D_i,DA(q_i)v)$. Thus the force contraction splits into potential and spring stress differences and two explicit translation residuals:
+\begin{align}
+R^{\rm site}_i&=B(f(q_i),S_i(q))+V(q_{i+1})-V(q_{i-1}),\\
+R^{\rm area}_i&=C(D_i,DA(q_i)S_i(q)-A(q_{i+1})+A(q_{i-1})).
+\end{align}
+The linear regulator component has zero channel derivative residual. For the area component, the residual equals the difference between the two cross products of the paired field increments on the left and right bonds; this is an exact identity, not an assumed small correction.
+
+Define the oriented interface stress combining kinetic, spring-channel and onsite potential terms:
+\[
+T_{ij}=K_{ij}+6h^2 C(A(q_j)-A(q_i),A(q_j)-A(q_i))
+-\tfrac{h^2}{2}[V(q_i)+V(q_j)].
+\]
+Substitution in the centered product rule yields
+\begin{equation}
+P_i(q,r)-P_i(p,q)+T_{i,i+1}-T_{i-1,i}
+=-\tfrac{h^2}{2}(R^{\rm site}_i+R^{\rm area}_i).
+\label{local}
+\end{equation}
+This is the actual native planar momentum equation (\texttt{native\_planar\_momentum\_balance}). On a consecutive segment only the endpoint stresses survive. For the entire periodic ring, every interface term cancels with its neighboring contribution, so
+\[
+ P_{\rm ring}(q,r)-P_{\rm ring}(p,q)
+=-\frac{h^2}{2}\sum_i(R^{\rm site}_i+R^{\rm area}_i).
+\]
+This is \texttt{StressEnergy.Momentum.native\_ring\_momentum\_balance} \cite{stress}. It holds for each exact planar native step and any positive period $N$; the algebra does not require a small amplitude or continuum limit. It does not prove the residuals vanish. Discrete translation by one site is not the infinitesimal continuous translation used in the continuum Noether momentum argument.
+\section{Matched channels and early-window inequality}
+Three readouts follow from orthogonal component projections in the real pairing: material $\Psi$ alone, the transverse components $\chi_0,\chi_1$, and the longitudinal regulator component $\chi_2$. Their sum is the full native reading by \texttt{reading\_partition}. No projection is applied to the evolution. To isolate the interaction, for any readout $M$ define
+\[
+M_*(n)=M_{\rm illuminated}(n)-M_{\rm dark}(n)-M_{\rm optical\ only}(n).
+\]
+The same subtraction applies to the independently evaluated translation remainder $R_*(n)$, summed over the ring. The exact ring-sector partition and subtraction give
+\[
+\Delta M_{\Psi,*}+\Delta M_{\perp,*}+\Delta M_{z,*}
+=-\tfrac{h^2}{2}R_*(n).
+\]
+Summing this over $n=0,\ldots,k-1$ gives the accumulated remainder identity for the three-channel endpoint change (\texttt{matched\_impulse\_over\_window}). In particular, transverse loss equals material gain on a ring step if and only if the longitudinal change equals the residual contribution (\texttt{transverse\_loss\_matches\_matter\_iff}). This does not assume only two channels carry momentum.
+
+A separate finite observation on the integer line sums matched readings at planes $-2,-1,0,1,2$, with the one-plane readout halo. These endpoints are fixed before comparison. The initial and final adjacent-layer pairs are separated by two updates. Define positive-loss sign for the transverse contribution, i.e., $L=M_{\perp,*}(0)-M_{\perp,*}(2)$; define gains $G=M_{\Psi,*}(2)-M_{\Psi,*}(0)$ and $W=M_{z,*}(2)-M_{z,*}(0)$. The rational certificate uses exact rational launch components and the rational squared timestep; it is identified with the real histories and real pairing through cast identities. Lean verifies the following strict inequalities by kernel reduction, rather than floating-point simulation:
+\begin{center}
+\begin{tabular}{ll}
+Material gain $G$ & $0.004<G<0.005$\\
+Transverse loss $L$ & $0.010<L<0.011$\\
+Longitudinal gain $W$ & $0.070<W<0.072$\\
+\end{tabular}
+\end{center}
+Consequently $0<G<L$ (\texttt{RadiationPressure.Impulse.front\_impulse\_mismatch}). The finite five-plane readout is not the whole ring: its endpoint stress terms cannot simply be dropped. Nor does the numerical difference $L-G$ equal the wake gain. Equation (\ref{local}) explains why both stress and residual bookkeeping remain necessary. A momentum gain and a charge-center displacement are distinct observables and must not be equated without a derived calibration.
+\section{Verification, scope and reproducibility}
+The model, the signed slab controls, the exact residual identity and the rational certificate are formalized in Lean 4.36.0. The exact source of this edition is the radiation repository snapshot \cite{recoil}, using the Stage 7 axial momentum result from the stress-energy snapshot \cite{stress}. The source files \texttt{Launch.lean}, \texttt{Balance.lean}, \texttt{Wide.lean}, \texttt{Transport.lean}, \texttt{MomentumReadout.lean}, \texttt{PlanarMomentum.lean}, \texttt{MomentumWindow.lean}, \texttt{SlabImpulse.lean}, \texttt{RationalSlab.lean}, and \texttt{ImpulseFront.lean} provide the explicit definitions and theorems described here (the momentum modules reside in the stress-energy dependency). The submitted port and its challenge statements are linked in \cite{pool}. At manuscript preparation the PR is open; the newer momentum extension is not represented as accepted or peer reviewed. The earlier proof profile and advisory review do not verify the later head by themselves. The expanded submission records seven challenge statements and 3,168 qualifying lines; required checks remain distinct from source review.
+
+The results concern the exact C19 action with the specified preparation, discrete time-link charge and raw axial pairing. They neither establish the standard continuum pressure on a calibrated material target nor identify the native momentum with a physical measurement in SI units. Full pulse clearance, a whole-pulse net transfer, persistent recoil and a continuum radiation-pressure coefficient remain open. The planar stress identity is not a complete covariant stress--energy tensor. Independent numerical/physical validation and derivation of operational rulers and clocks are needed before empirical claims can be made.
+
+\textbf{Author and licensing.} Greg D. Partin directed this research. AI assistance produced the Lean formalization and port and assisted manuscript preparation. The cited source repositories retain MIT licenses; this manuscript is licensed CC BY-NC-ND 4.0. All theorem and numerical claims above are scoped to the pinned source, not evidence that the framework describes the physical universe.
+
+\begin{thebibliography}{9}
+\bibitem{maxwell} J. Clerk Maxwell, A dynamical theory of the electromagnetic field, \emph{Philosophical Transactions of the Royal Society of London} 155 (1865), 459--512. \href{https://doi.org/10.1098/rstl.1865.0008}{doi:10.1098/rstl.1865.0008}.
+\bibitem{core} G. D. Partin, C19Core: Variational dynamics, conservation, and controlled long-wave approximation for a reciprocal two-field lattice (2026). \href{https://doi.org/10.5281/zenodo.25642150}{doi:10.5281/zenodo.25642150}. Native source pin: \href{https://github.com/gpartin/C19Core/tree/57b1b5123c87c1682579c48e507bd1827476f6d5}{57b1b512}.
+\bibitem{optics} G. D. Partin, Source-free Maxwell waves and nonlinear packet compatibility from a two-field C19 lattice action (2026). \href{https://doi.org/10.5281/zenodo.25642124}{doi:10.5281/zenodo.25642124}.
+\bibitem{recoil} G. D. Partin, LeanRadiationPressureDerivation, immutable source \href{https://github.com/gpartin/LeanRadiationPressureDerivation/tree/82f7d0f0da6f9a3c935c184cb531a795aafa9206}{82f7d0f0da6f9a3c935c184cb531a795aafa9206} (2026).
+\bibitem{stress} G. D. Partin, LeanStressEnergyDerivation, Stage 7 axial momentum balance, immutable source \href{https://github.com/gpartin/LeanStressEnergyDerivation/tree/97eb41e3e0cede18c60cba534fc64af2dd7b0d11}{97eb41e3e0cede18c60cba534fc64af2dd7b0d11} (2026).
+\bibitem{pool} G. D. Partin, Live-slab recoil and axial momentum balance on a cubic lattice, \href{https://github.com/LeanPool/lean-pool/pull/1591}{LeanPool PR \#1591}, submitted version inspected at \href{https://github.com/LeanPool/lean-pool/tree/9da4cc9ec3572d62ab0fa62cabbee238f07ac913}{9da4cc9e} (2026).
+\end{thebibliography}
+\end{document}
+
+
