@@ -56,3 +56,5 @@ ruler/clock calibration, and the continuum pressure coefficient remain open.
 
 G. D. Partin directed the research. AI assistance was used for formalization
 and verification. Source is released under the MIT license.
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
