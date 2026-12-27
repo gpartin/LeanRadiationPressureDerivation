@@ -5,6 +5,10 @@ initially occupies one longitudinal plane on a live χ background. Two masked
 samples of the four-face Maxwell carrier enter the preparation on one side of
 the slab. The complete coupled centered update then advances both fields.
 
+## Research preprint
+
+[Live-Slab Recoil and Axial Momentum Balance from a Two-Field C19 Lattice Action](https://doi.org/10.5281/zenodo.25672425) (version 1.0; [stable concept DOI](https://doi.org/10.5281/zenodo.25672424)). See the [paper and exact archived source revisions](paper/README.md), including the expanded momentum proof submitted as [LeanPool PR #1591](https://github.com/LeanPool/lean-pool/pull/1591). The paper is CC BY-NC-ND 4.0; Lean code remains MIT.
+
 ## Verification
 
 The manifest pins Lean 4.36.0, C19Core `57b1b512` and LeanMaxwellDerivation
