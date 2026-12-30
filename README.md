@@ -11,8 +11,9 @@ the slab. The complete coupled centered update then advances both fields.
 
 ## Verification
 
-The manifest pins Lean 4.36.0, C19Core `57b1b512` and LeanMaxwellDerivation
-`09666f71`. From a clean checkout using the locked dependencies, run:
+The active manifest pins Lean 4.37.0, C19Core `6e13055f` and LeanMaxwellDerivation
+`b36483c9`. The publication archive retains its original pinned research snapshot.
+From a clean checkout using the locked dependencies, run:
 
 ```sh
 lake exe cache get
