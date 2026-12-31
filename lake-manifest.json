@@ -17,8 +17,8 @@
     {
       "type": "git",
       "url": "https://github.com/gpartin/LeanMaxwellDerivation.git",
-      "rev": "c468fc7dd05f2aa8104ee277f2e2d085b097ef99",
-      "inputRev": "c468fc7dd05f2aa8104ee277f2e2d085b097ef99",
+      "rev": "fbf44950579a604367eb020520e65dd03b62cf77",
+      "inputRev": "fbf44950579a604367eb020520e65dd03b62cf77",
       "subDir": null,
       "scope": "",
       "inherited": false,
